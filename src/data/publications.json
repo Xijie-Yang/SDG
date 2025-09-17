@@ -2,7 +2,7 @@
     {
         "name": "AnySplat",
         "title": "AnySplat: Feed-forward 3D Gaussian Splatting from Unconstrained Views",
-        "source": "preprint",
+        "source": "SIGGRAPH Asia 2025 (TOG)",
         "authors": [
             "Lihan Jiang",
             "Yucheng Mao",
@@ -154,7 +154,7 @@
     {
         "name": "GausSim",
         "title": "GausSim: Foreseeing Reality by Gaussian Simulator for Elastic Objects",
-        "source": "preprint",
+        "source": "ICCV 2025",
         "authors": [
             "Yidi Shao",
             "Mu Huang",
@@ -169,6 +169,10 @@
             {
                 "name": "Paper (arXiv)",
                 "url": "https://arxiv.org/abs/2412.17804"
+            },
+            {
+                "name": "Paper (publisher)",
+                "url": "https://iccv.thecvf.com/virtual/2025/poster/1695"
             }
         ],
         "visual": "GausSim.jpg",
@@ -178,7 +182,7 @@
     {
         "name": "Proc-GS",
         "title": "Proc-GS: Procedural Building Generation for City Assembly with 3D Gaussians",
-        "source": "preprint",
+        "source": "CVPR 2025 Workshop",
         "authors": [
             "Yixuan Li",
             "Xingjian Ran",
@@ -198,6 +202,14 @@
             {
                 "name": "Paper (arXiv)",
                 "url": "https://arxiv.org/abs/2412.07660"
+            },
+            {
+                "name": "Paper (publisher)",
+                "url": "https://openaccess.thecvf.com/content/CVPR2025W/USM3D/html/Li_Proc-GS_Procedural_Building_Generation_for_City_Assembly_with_3D_Gaussians_CVPRW_2025_paper.html"
+            },
+            {
+                "name": "CVPR 2025 Workshop",
+                "url": "https://cvpr.thecvf.com/virtual/2025/workshop/32313"
             }
         ],
         "visual": "Proc-GS.jpg",
@@ -313,7 +325,7 @@
     {
         "name": "Scaffold-GS",
         "title": "Scaffold-GS: Structured 3D Gaussians for View-Adaptive Rendering",
-        "source": "CVPR 2024",
+        "source": "CVPR 2024 Highlight",
         "authors": [
             "Tao Lu",
             "Mulin Yu",
@@ -335,6 +347,10 @@
             {
                 "name": "Paper (open access)",
                 "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Lu_Scaffold-GS_Structured_3D_Gaussians_for_View-Adaptive_Rendering_CVPR_2024_paper.html"
+            },
+            {
+                "name": "CVPR 2024",
+                "url": "https://cvpr.thecvf.com/virtual/2024/poster/31203"
             },
             {
                 "name": "Paper (publisher)",
