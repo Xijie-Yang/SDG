@@ -109,7 +109,7 @@ export default function PublicationCard({ publication }) {
       {publication.visual && (
         <p>
           <img
-            src={import.meta.env.BASE_URL + "/visuals/" + publication.visual}
+            src={import.meta.env.BASE_URL + "visuals/" + publication.visual}
             alt={publication.visual}
             style={{ width: "100%" }}
           />
