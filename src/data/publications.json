@@ -1,5 +1,153 @@
 [
     {
+        "name": "EAG-PT",
+        "title": "EAG-PT: Emission-Aware Gaussians and Path Tracing for Diffuse Indoor Scene Reconstruction and Editing",
+        "source": "SIGGRAPH 2026",
+        "authors": [
+            "Xijie Yang",
+            "Mulin Yu",
+            "Changjian Jiang",
+            "Kerui Ren",
+            "Tao Lu",
+            "Jiangmiao Pang",
+            "Dahua Lin",
+            "Bo Dai",
+            "Linning Xu"
+        ],
+        "links": [
+            {
+                "name": "Project Page",
+                "url": "https://eag-pt.github.io"
+            },
+            {
+                "name": "Paper (arXiv)",
+                "url": "https://arxiv.org/abs/2601.23065"
+            }
+        ],
+        "visual": "EAG-PT.jpg",
+        "tldr": "EAG-PT reconstructs indoor scenes with 2D Gaussians for editable diffuse global illumination. By separating emissive and non-emissive components and combining efficient reconstruction with path tracing, it enables more natural, physically consistent scene editing than radiance-field methods, while avoiding the geometry limitations of mesh-based inverse rendering.",
+        "abstract": "Recent radiance-field-based reconstruction methods, such as NeRF and 3DGS, achieve high visual fidelity for indoor scenes, but often break down under scene editing due to baked illumination and the lack of explicit light transport. In contrast, inverse path tracing methods based on mesh representations enforce correct light transport but require highly accurate geometry, making them difficult to apply robustly to real indoor scenes. We present Emission-Aware Gaussians and Path Tracing (EAG-PT), a method for physically based reconstruction and rendering of indoor scenes using a unified 2D Gaussian representation, targeting editable diffuse global illumination. Our approach consists of three key ideas: (1) representing indoor scenes with 2D Gaussians as a transport-friendly geometric proxy that avoids explicit mesh reconstruction; (2) explicitly separating emissive and non-emissive components during reconstruction to support editing; and (3) decoupling reconstruction from final rendering by using efficient single-bounce optimization and high-quality multi-bounce path tracing, respectively. Experiments on synthetic and real indoor scenes show that EAG-PT produces more natural and physically consistent edited renderings than radiance-field reconstructions, while preserving finer geometric detail and avoiding mesh-induced artifacts compared with mesh-based inverse path tracing. These results highlight the potential of our approach for applications such as interior design, XR content creation, and embodied AI."
+    },
+    {
+        "name": "M^3",
+        "title": "M³: Dense Matching Meets Multi-View Foundation Models for Monocular Gaussian Splatting SLAM",
+        "source": "preprint",
+        "authors": [
+            "Kerui Ren",
+            "Guanghao Li",
+            "Changjian Jiang",
+            "Yingxiang Xu",
+            "Tao Lu",
+            "Linning Xu",
+            "Junting Dong",
+            "Jiangmiao Pang",
+            "Mulin Yu",
+            "Bo Dai"
+        ],
+        "links": [
+            {
+                "name": "Project Page",
+                "url": "https://city-super.github.io/M3/"
+            },
+            {
+                "name": "Paper (arXiv)",
+                "url": "https://arxiv.org/abs/2603.16844"
+            }
+        ],
+        "visual": "M^3.jpg",
+        "tldr": "M^3 is a Monocular Gaussian Splatting SLAM with a Multi-view foundation model for dense Matching.",
+        "abstract": "Streaming reconstruction from uncalibrated monocular video remains challenging, as it requires both high-precision pose estimation and computationally efficient online refinement in dynamic environments. While coupling 3D foundation models with SLAM frameworks is a promising paradigm, a critical bottleneck persists: most multi-view foundation models estimate poses in a feed-forward manner, yielding pixel-level correspondences that lack the requisite precision for rigorous geometric optimization. To address this, we present M^3, which augments the Multi-view foundation model with a dedicated Matching head to facilitate fine-grained dense correspondences and integrates it into a robust Monocular Gaussian Splatting SLAM. M^3 further enhances tracking stability by incorporating dynamic area suppression and cross-inference intrinsic alignment. Extensive experiments on diverse indoor and outdoor benchmarks demonstrate state-of-the-art accuracy in both pose estimation and scene reconstruction. Notably, M^3 reduces ATE RMSE by 64.3% compared to VGGT-SLAM 2.0 and outperforms ARTDECO by 2.11 dB in PSNR on the ScanNet++ dataset."
+    },
+    {
+        "name": "SoMA",
+        "title": "SoMA: A Real-to-Sim Neural Simulator for Robotic Soft-body Manipulation",
+        "source": "preprint",
+        "authors": [
+            "Mu Huang",
+            "Hui Wang",
+            "Kerui Ren",
+            "Linning Xu",
+            "Yunsong Zhou",
+            "Mulin Yu",
+            "Bo Dai",
+            "Jiangmiao Pang"
+        ],
+        "links": [
+            {
+                "name": "Project Page",
+                "url": "https://city-super.github.io/SoMA/"
+            },
+            {
+                "name": "Paper (arXiv)",
+                "url": "https://arxiv.org/abs/2602.02402"
+            }
+        ],
+        "visual": "SoMA.jpg",
+        "tldr": "SoMA is a Gaussian splat neural simulator that models deformable object dynamics from real-world robot manipulation, enabling action-conditioned, stable long-horizon simulation with high-fidelity, multi-view–consistent rendering.",
+        "abstract": "Simulating deformable objects under rich interactions remains a fundamental challenge for real-to-sim robot manipulation, with dynamics jointly driven by environmental effects and robot actions. Existing simulators rely on predefined physics or data-driven dynamics without robot-conditioned control, limiting accuracy, stability, and generalization. This paper presents SoMA, a 3D Gaussian Splat simulator for soft-body manipulation. SoMA couples deformable dynamics, environmental forces, and robot joint actions in a unified latent neural space for end-to-end real-to-sim simulation. Modeling interactions over learned Gaussian splats enables controllable, stable long-horizon manipulation and generalization beyond observed trajectories without predefined physical models. SoMA improves resimulation accuracy and generalization on real-world robot manipulation by 20%, enabling stable simulation of complex tasks such as long-horizon cloth folding."
+    },
+    {
+        "name": "PLANING",
+        "title": "PLANING: A Loosely Coupled Triangle-Gaussian Framework for Streaming 3D Reconstruction",
+        "source": "preprint",
+        "authors": [
+            "Changjian Jiang",
+            "Kerui Ren",
+            "Xudong Li",
+            "Kaiwen Song",
+            "Guanghao Li",
+            "Linning Xu",
+            "Tao Lu",
+            "Junting Dong",
+            "Yu Zhang",
+            "Bo Dai",
+            "Mulin Yu"
+        ],
+        "links": [
+            {
+                "name": "Project Page",
+                "url": "https://city-super.github.io/PLANING/"
+            },
+            {
+                "name": "Paper (arXiv)",
+                "url": "https://arxiv.org/abs/2601.22046"
+            }
+        ],
+        "visual": "PLANNING.jpg",
+        "tldr": "PLANING introduces a loosely coupled triangle-Gaussian representation and a monocular streaming framework that jointly achieves accurate geometry, high-fidelity rendering, and efficient planar abstraction for embodied AI applications.",
+        "abstract": "Streaming reconstruction from monocular image sequences remains challenging, as existing methods typically favor either high-quality rendering or accurate geometry, but rarely both. We present PLANING, an efficient on-the-fly reconstruction framework built on a hybrid representation that loosely couples explicit geometric primitives with neural Gaussians, enabling geometry and appearance to be modeled in a decoupled manner. This decoupling supports an online initialization and optimization strategy that separates geometry and appearance updates, yielding stable streaming reconstruction with substantially reduced structural redundancy. PLANING improves dense mesh Chamfer-L2 by 18.52% over PGSR, surpasses ARTDECO by 1.31 dB PSNR, and reconstructs ScanNetV2 scenes in under 100 seconds, over 5x faster than 2D Gaussian Splatting, while matching the quality of offline per-scene optimization. Beyond reconstruction quality, the structural clarity and computational efficiency of PLANING make it well suited for a broad range of downstream applications, such as enabling large-scale scene modeling and simulation-ready environments for embodied AI."
+    },
+    {
+        "name": "ARTDECO",
+        "title": "ARTDECO: Towards Efficient and High-Fidelity On-the-Fly 3D Reconstruction with Structured Scene Representation",
+        "source": "ICLR 2026",
+        "authors": [
+            "Guanghao Li",
+            "Kerui Ren",
+            "Linning Xu",
+            "Zhewen Zheng",
+            "Changjian Jiang",
+            "Xin Gao",
+            "Bo Dai",
+            "Jian Pu",
+            "Mulin Yu",
+            "Jiangmiao Pang"
+        ],
+        "links": [
+            {
+                "name": "Project Page",
+                "url": "https://city-super.github.io/artdeco/"
+            },
+            {
+                "name": "Paper (arXiv)",
+                "url": "https://arxiv.org/abs/2510.08551"
+            }
+        ],
+        "visual": "ARTDECO.jpg",
+        "tldr": "ARTDECO unifies 3D foundation priors with structured scene representations, enabling robust and generalizable 3D reconstruction of diverse real-world scenes using only monocular video.",
+        "abstract": "On-the-fly 3D reconstruction from monocular image sequences is a long-standing challenge in computer vision, critical for applications such as real-to-sim, AR/VR, and robotics. Existing methods face a major tradeoff: per-scene optimization yields high fidelity but is computationally expensive, whereas feed-forward foundation models enable real-time inference but struggle with accuracy and robustness. In this work, we propose ARTDECO, a unified framework that combines the efficiency of feed-forward models with the reliability of SLAM-based pipelines. ARTDECO uses 3D foundation models for pose estimation and point prediction, coupled with a Gaussian decoder that transforms multi-scale features into structured 3D Gaussians. To sustain both fidelity and efficiency at scale, we design a hierarchical Gaussian representation with a LoD-aware rendering strategy, which improves rendering fidelity while reducing redundancy. Experiments on eight diverse indoor and outdoor benchmarks show that ARTDECO delivers interactive performance comparable to SLAM, robustness similar to feed-forward systems, and reconstruction quality close to per-scene optimization, providing a practical path toward on-the-fly digitization of real-world environments with both accurate geometry and high visual fidelity."
+    },
+    {
         "name": "AnySplat",
         "title": "AnySplat: Feed-forward 3D Gaussian Splatting from Unconstrained Views",
         "source": "SIGGRAPH Asia 2025 (TOG)",
@@ -29,12 +177,12 @@
         ],
         "visual": "AnySplat.jpg",
         "tldr": "We introduce AnySplat, a feed-forward network for novel-view synthesis from uncalibrated image collections in both sparse- and dense-view scenarios.",
-        "abstract": "We introduce AnySplat, a feed-forward network for novel-view synthesis from uncalibrated image collections. In contrast to traditional neural-rendering pipelines that demand known camera poses and per-scene optimization, or recent feed-forward methods that buckle under the computational weight of dense views—our model predicts everything in one shot. A single forward pass yields a set of 3D Gaussian primitives encoding both scene geometry and appearance, and the corresponding camera intrinsics and extrinsics for each input image. This unified design scales effortlessly to casually captured, multi-view datasets without any pose annotations. In extensive zero-shot evaluations, AnySplat matches the quality of pose-aware baselines in both sparse- and dense-view scenarios while surpassing existing pose-free approaches. Moreover, it greatly reduce rendering latency compared to optimization-based neural fields, bringing real-time novel-view synthesis within reach for unconstrained capture settings. "
+        "abstract": "We introduce AnySplat, a feed-forward network for novel-view synthesis from uncalibrated image collections. In contrast to traditional neural-rendering pipelines that demand known camera poses and per-scene optimization, or recent feed-forward methods that buckle under the computational weight of dense views—our model predicts everything in one shot. A single forward pass yields a set of 3D Gaussian primitives encoding both scene geometry and appearance, and the corresponding camera intrinsics and extrinsics for each input image. This unified design scales effortlessly to casually captured, multi-view datasets without any pose annotations. In extensive zero-shot evaluations, AnySplat matches the quality of pose-aware baselines in both sparse- and dense-view scenarios while surpassing existing pose-free approaches. Moreover, it greatly reduce rendering latency compared to optimization-based neural fields, bringing real-time novel-view synthesis within reach for unconstrained capture settings."
     },
     {
         "name": "MV-CoLight",
         "title": "MV-CoLight: Efficient Object Compositing with Consistent Lighting and Shadow Generation",
-        "source": "preprint",
+        "source": "NIPS 2025",
         "authors": [
             "Kerui Ren",
             "Jiayang Bai",
