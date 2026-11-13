@@ -31,7 +31,7 @@
     {
         "name": "M^3",
         "title": "M³: Dense Matching Meets Multi-View Foundation Models for Monocular Gaussian Splatting SLAM",
-        "source": "preprint",
+        "source": "SIGGRAPH Asia 2026",
         "authors": [
             "Kerui Ren",
             "Guanghao Li",
@@ -61,7 +61,7 @@
     {
         "name": "SoMA",
         "title": "SoMA: A Real-to-Sim Neural Simulator for Robotic Soft-body Manipulation",
-        "source": "preprint",
+        "source": "ICML 2026",
         "authors": [
             "Mu Huang",
             "Hui Wang",
@@ -89,7 +89,7 @@
     {
         "name": "PLANING",
         "title": "PLANING: A Loosely Coupled Triangle-Gaussian Framework for Streaming 3D Reconstruction",
-        "source": "preprint",
+        "source": "NeurIPS 2026",
         "authors": [
             "Changjian Jiang",
             "Kerui Ren",
@@ -209,7 +209,7 @@
     {
         "name": "HaloGS",
         "title": "HaloGS: Loose Coupling of Compact Geometry and Gaussian Splats for 3D Scenes",
-        "source": "preprint",
+        "source": "ISPRS",
         "authors": [
             "Changjian Jiang",
             "Kerui Ren",
@@ -228,6 +228,10 @@
             {
                 "name": "Paper (arXiv)",
                 "url": "https://arxiv.org/abs/2505.20267"
+            },
+            {
+                "name": "Paper (publisher)",
+                "url": "https://www.sciencedirect.com/science/article/abs/pii/S0924271626002108"
             }
         ],
         "visual": "HaloGS.jpg",
