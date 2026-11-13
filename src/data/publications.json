@@ -1,5 +1,246 @@
 [
     {
+        "name": "InternW0-Δ",
+        "title": "InternW0-Δ: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data",
+        "source": "preprint",
+        "authors": [
+            "Xingyu Miao",
+            "Zizun Li",
+            "Baole Fang",
+            "Kaiwen Song",
+            "Tenghui Wang",
+            "Hanxue Zhang",
+            "Yating Wang",
+            "Xudong Li",
+            "Yuping He",
+            "Xueyuan Wei",
+            "Chao Gao",
+            "Xijie Yang",
+            "Yingxiang Xu",
+            "Kerui Ren",
+            "Wenqi Guo",
+            "Jianjun Zhou",
+            "Xinzhe Wang",
+            "Weiguang Zhao",
+            "Ni Yang",
+            "Zetao Cai",
+            "Yufei Xue",
+            "Hengjie Li",
+            "Zeyu He",
+            "Yuanzhen Zhou",
+            "Rong Fu",
+            "Jianyang Zhang",
+            "Siwei Cui",
+            "Fuxian Huang",
+            "Yunsong Zhou",
+            "Xing Gao",
+            "Yifei Yao",
+            "Qiaojun Yu",
+            "Kailin Li",
+            "Ming Zhou",
+            "Mu Huang",
+            "Xinyue Li",
+            "Wenze Cui",
+            "Bingqi Jiang",
+            "Xueyue Zhu",
+            "Junting Dong",
+            "Haoyu Guo",
+            "Tao Lu",
+            "Mulin Yu",
+            "Bowen Zhou",
+            "Bin Zhao",
+            "Tianfan Xue",
+            "Weinan Zhang",
+            "Chunhua Shen"
+        ],
+        "links": [
+            {
+                "name": "Project Page",
+                "url": "https://internrobotics.github.io/InternW0-Delta/"
+            },
+            {
+                "name": "Paper (arXiv)",
+                "url": "https://arxiv.org/abs/2609.31394"
+            }
+        ],
+        "visual": "InternW0-Δ.jpg",
+        "tldr": "InternW0-Δ integrates visual dynamics, scene semantics, and geometric priors to generate robot actions, using over 20,000 hours of training data.",
+        "abstract": "World Action Models (WAMs) jointly model visual dynamics and action generation for generalist robot manipulation. A central challenge is to integrate priors from large-scale pretrained models---including visual dynamics, scene semantics, geometry, and motion---into a unified framework for robot action generation. We introduce InternW0-$\\Delta$, a unified WAM pretrained on a heterogeneous corpus that outperforms prior methods across simulation benchmarks and real-robot platforms. InternW0-$\\Delta$ combines pretrained visual dynamics, scene-level semantics, 4D geometric and motion priors, and action generation within a Mixture-of-Transformers (MoT) framework. A pretrained video expert and an action expert interact under semantic guidance from a frozen VLM, while a pretrained 4D foundation model injects geometric and motion priors through training-only distillation. We further introduce Causal Imprint, which learns future-relevant scene changes from training-only future supervision and provides predictive representations directly to the action expert without future-video rollout at inference. For large-scale joint training, we construct a heterogeneous corpus of robot demonstrations, UMI data, egocentric human demonstrations, and Ego2Robot data, curated and aligned under a common state-action representation. The resulting corpus contains over 20K hours of processed training data, to our knowledge the largest open-source corpus of its kind. We pretrain InternW0-$\\Delta$ on this corpus and demonstrate strong performance across simulation benchmarks and real-robot platforms. We will open source the training code, model weights, infrastructure, data-processing pipeline, and processed data where licenses permit. Project page: https://internrobotics.github.io/InternW0-Delta/"
+    },
+    {
+        "name": "RoboAtom",
+        "title": "RoboAtom: Large-scale Atomic-Action Supervision for Robot Learning",
+        "source": "preprint",
+        "authors": [
+            "Xueyuan Wei",
+            "Xuanxu Wang",
+            "Xudong Li",
+            "Yuping He",
+            "Wanshui Gan",
+            "Jiaqi Peng",
+            "Wenqi Guo",
+            "Jianjun Zhou",
+            "Junting Dong",
+            "Chunhua Shen",
+            "Haoyu Guo",
+            "Mulin Yu",
+            "Tao Lu"
+        ],
+        "links": [
+            {
+                "name": "Project Page",
+                "url": "https://internrobotics.github.io/RoboAtom/"
+            },
+            {
+                "name": "Paper (arXiv)",
+                "url": "https://arxiv.org/abs/2610.40207"
+            }
+        ],
+        "visual": "RoboAtom.jpg",
+        "tldr": "RoboAtom provides consistent atomic-action labels across robot datasets, supporting automatic skill annotation and hierarchical robot control.",
+        "abstract": "Fine-grained action annotations can support skill reuse and compositional generalization in robot policies. However, robot datasets typically provide task-level instructions without subtask annotations. Although some include subtask labels, inconsistent formats and conventions hinder cross-source joint training. We propose RoboAtom-Data, which adds unified, time-aligned atomic-action annotations to existing data from multiple sources, covering 1.45 million trajectories, 6.88 million skill-labeled segments, and 16,882.1 hours. Our pipeline combines a unified protocol, large-scale manual annotation, propagation across repeated executions with the same ordered skill sequence, and multi-stage quality control. We evaluate the dataset through automatic atomic-action annotation and robot control. We construct RoboAtom-Bench to standardize evaluation of skill recognition and temporal boundary localization. Trained on the annotated data, RoboAtom-Anno achieves better automatic annotation performance than all evaluated open- and closed-source models on both RoboAtom-Bench and the external WGO-Bench. For robot control, atomic-action supervision paired with hierarchical execution improves task success over task-level baselines on LIBERO-Long, LIBERO-Plus, and RoboTwin. We will release the data, benchmark, model, and construction pipeline to support further research on skill-level robot learning."
+    },
+    {
+        "name": "Real2Gym",
+        "title": "Real2Gym: Building Gyms from Videos, Bringing Skills to Robots",
+        "source": "preprint",
+        "authors": [
+            "Kerui Ren",
+            "Yingxiang Xu",
+            "Kaiwen Song",
+            "Linning Xu",
+            "Bo Dai",
+            "Mulin Yu",
+            "Tao Lu"
+        ],
+        "links": [
+            {
+                "name": "Project Page",
+                "url": "https://real2gym.github.io/"
+            },
+            {
+                "name": "Paper (arXiv)",
+                "url": "https://arxiv.org/abs/2609.37089"
+            }
+        ],
+        "visual": "Real2Gym.jpg",
+        "tldr": "Real2Gym converts demonstration videos into interactive simulation environments where agents develop reusable manipulation skills for physical robots.",
+        "abstract": "Real-world videos provide rich demonstrations of manipulation, but turning them into reusable robot skills requires visually aligned environments, executable physical interactions, and mechanisms for learning from experience. We introduce Real2Gym, an agentic Real2Sim2Real framework that turns human and robot demonstrations into interactive simulation gyms and brings skills acquired in simulation to physical robots. The Real2Sim module reconstructs editable scenes, aligns objects and cameras with the input, validates demonstrated or retargeted actions through native physics execution, and generates task-conditioned variations with action-feasibility checks. Within these environments, the agent generates executable code for manipulation stages, observes their outcomes, and distills successful attempts and failures into reusable task procedures, object-relative motions, and recovery strategies. Through a shared perception-and-control interface, these skills guide subsequent execution in simulation and on real robots, with motions adapted to current observations and no updates to the underlying model weights. Extensive evaluations demonstrate that Real2Gym enables high-fidelity simulation environment reconstruction, outperforming GPT-6 Astra Direct Mode by 16.7% in success rate with approximately 74.9% fewer policy-execution tokens across these environments, while exceeding it by 33.3% in physical robot execution success rate across four tasks on a real Franka robot."
+    },
+    {
+        "name": "InfiniHand",
+        "title": "InfiniHand: Streaming World-Space Hand Motion Estimation from Egocentric Video",
+        "source": "preprint",
+        "authors": [
+            "Kerui Ren",
+            "Kaiwen Song",
+            "Weiguang Zhao",
+            "Yuxi Wang",
+            "Yufei Liu",
+            "Bo Dai",
+            "Haoyu Guo",
+            "Chunhua Shen",
+            "Mulin Yu",
+            "Tao Lu",
+            "Junting Dong"
+        ],
+        "links": [
+            {
+                "name": "Project Page",
+                "url": "https://infinihand.github.io/"
+            },
+            {
+                "name": "Paper (arXiv)",
+                "url": "https://arxiv.org/abs/2609.35743"
+            }
+        ],
+        "visual": "InfiniHand.jpg",
+        "tldr": "InfiniHand jointly reconstructs hand articulation and camera motion from egocentric video, producing streaming hand trajectories in world coordinates.",
+        "abstract": "World-space hand motion estimation from egocentric video requires recovering 3D articulated hand geometry while tracking camera egomotion. Existing approaches heavily rely on cascading independent hand pose estimators and SLAM systems, resulting in error accumulation, complex pipelines, and severe computational overhead. To address these limitations, we present InfiniHand, an end-to-end streaming feed-forward framework that jointly estimates MANO parameters, camera trajectories, and hand locations directly from uncalibrated egocentric video. InfiniHand integrates persistent spatiotemporal memory with hand-centered visual features, explicitly coupling camera motion with local hand geometry within a unified architecture. We train InfiniHand in two progressive stages by first learning robust camera-space hand priors and then extending to streaming world-space reconstruction. To support this process, we aggregate a pretraining corpus of approximately 5,000 hours of egocentric data across multiple public datasets. Extensive evaluations demonstrate that InfiniHand outperforms state-of-the-art baselines on in-domain benchmarks, achieving a 21.4% reduction in ARCTIC PA-p compared to ViDiHand while substantially mitigating world-space drift. Furthermore, InfiniHand generalizes robustly to in-the-wild videos and operates at 11.19 FPS, delivering more than twice the throughput of HaWoR."
+    },
+    {
+        "name": "GeoVerse",
+        "title": "GeoVerse: World-Consistent Novel View Synthesis in Geometric Latent Space",
+        "source": "preprint",
+        "authors": [
+            "Kerui Ren",
+            "Tao Lu",
+            "Linning Xu",
+            "Changjian Jiang",
+            "Mu Huang",
+            "Chunhua Shen",
+            "Mulin Yu",
+            "Bo Dai"
+        ],
+        "links": [
+            {
+                "name": "Project Page",
+                "url": "https://geoverse-nvs.github.io/"
+            },
+            {
+                "name": "Paper (arXiv)",
+                "url": "https://arxiv.org/abs/2609.35734"
+            }
+        ],
+        "visual": "GeoVerse.jpg",
+        "tldr": "GeoVerse combines geometric latent diffusion, video priors, and persistent spatial memory to synthesize consistent novel views from sparse images.",
+        "abstract": "Novel view synthesis from sparse images must reconcile faithful reconstruction of observed regions with plausible completion of unseen content, while maintaining world consistency across viewpoints. Existing geometry-based methods preserve observed scene structure but often struggle to complete unseen regions, whereas video generative models offer rich appearance priors but accumulate inconsistencies during sequential view generation. We propose GeoVerse, a framework that synthesizes world-consistent novel views by performing generation within the geometric latent space of a pretrained 3D foundation model and injecting appearance priors from a video generative model. Specifically, GeoVerse extracts multilevel features from Wan2.2 VACE and injects them into the geometric latent diffusion model via a ControlNet-style adapter, incorporating video-learned appearance priors to enhance structural completion. To enforce cross-view coherence, a global spatial memory continuously aggregates observed and synthesized content, reprojecting target-aligned guidance to anchor subsequent predictions to a shared scene representation. Extensive experiments across diverse datasets demonstrate improved visual quality and geometric consistency, with a 2.23 dB higher PSNR on DL3DV and 32.4% lower ATE on Mip-NeRF360 compared to GLD."
+    },
+    {
+        "name": "MIRAGE",
+        "title": "MIRAGE: Metric Inference and Reliability-Aware Gaussian Estimation from Feed-Forward Vision",
+        "source": "preprint",
+        "authors": [
+            "Xinzhe Wang",
+            "Changjian Jiang",
+            "Kaiwen Song",
+            "Xudong Li",
+            "Kerui Ren",
+            "Ran Yi",
+            "Lizhuang Ma",
+            "Chunhua Shen",
+            "Linning Xu",
+            "Tao Lu",
+            "Mulin Yu"
+        ],
+        "links": [
+            {
+                "name": "Project Page",
+                "url": "https://hiroxzwang.github.io/publications/mirage/"
+            },
+            {
+                "name": "Paper (arXiv)",
+                "url": "https://arxiv.org/abs/2610.12568"
+            }
+        ],
+        "visual": "MIRAGE.jpg",
+        "tldr": "MIRAGE combines feed-forward visual geometry with LiDAR–inertial motion estimates for accurate metric trajectories and detailed Gaussian scene reconstruction.",
+        "abstract": "Feed-forward 3D priors enable high-quality reconstruction from image streams but often lack reliable metric scale and suffer from long-term trajectory drift. In contrast, LiDAR--inertial estimation provides metrically accurate motion but lacks the image-space consistency needed for high-fidelity reconstruction. We propose $MIRAGE$, which anchors feed-forward visual geometry to LiDAR--IMU metric motion and regulates online pose corrections according to correspondence support and cross-modal agreement, jointly enabling accurate metric pose estimation and high-fidelity Gaussian reconstruction. Experiments on Oxford Spires, M2DGR and INS show that MIRAGE achieves accurate metric trajectory estimation, outperforming COLMAP, a widely used but computationally expensive reference for vision-only benchmarks. Motivated by the scarcity of long-horizon monocular benchmarks for large-scale indoor reconstruction, we further build a multimodal data-collection platform and use MIRAGE to establish accurate 6-DoF reference trajectories for a new vision-only benchmark. We benchmark recent monocular large-scale reconstruction methods on this dataset, providing a systematic evaluation of their performance in long-horizon indoor scenes."
+    },
+    {
+        "name": "AquaFlow",
+        "title": "AquaFlow: A Monocular Gaussian Splatting SLAM for Underwater Streaming Reconstruction",
+        "source": "preprint",
+        "authors": [
+            "Yingxiang Xu",
+            "Kerui Ren",
+            "Wenqi Guo",
+            "Changjian Jiang",
+            "Tao Lu",
+            "Linning Xu",
+            "Mulin Yu"
+        ],
+        "links": [
+            {
+                "name": "Paper (arXiv)",
+                "url": "https://arxiv.org/abs/2608.22906"
+            }
+        ],
+        "visual": "AquaFlow.jpg",
+        "tldr": "AquaFlow combines underwater-adapted geometric priors and optical modeling for accurate monocular tracking and streaming Gaussian reconstruction.",
+        "abstract": "Recent monocular 3D Gaussian Splatting (3DGS) streaming reconstruction methods have achieved impressive performance by balancing reconstruction quality and efficiency. However, extending these frameworks to underwater scenes remains challenging due to severe visual degradation, such as light attenuation and scattering, which degrades camera pose tracking and distorts scene geometry. To address these challenges, we propose AquaFlow, a monocular Gaussian Splatting streaming reconstruction framework for efficient and high-fidelity underwater reconstruction. Specifically, AquaFlow fine-tunes a 3D vision foundation model on large-scale underwater data for robust pose and pointmap estimation, and introduces a medium-guided incremental Gaussian initialization strategy for streaming mapping. Furthermore, we develop a streaming-compatible hybrid scene representation that integrates structured, distance-conditioned neural Gaussians with a physics-inspired optical model to compensate for underwater image formation effects, enabling accurate scene reconstruction. We evaluate AquaFlow on a comprehensive dataset of 62 diverse underwater trajectories, collected from both public benchmarks and in-the-wild web videos across various scales. Extensive experiments demonstrate that AquaFlow achieves state-of-the-art tracking and rendering performance, reducing average localization error by 13.2% and improving PSNR by 4.74 dB compared to WaterSplat-SLAM."
+    },
+    {
         "name": "EAG-PT",
         "title": "EAG-PT: Emission-Aware Gaussians and Path Tracing for Diffuse Indoor Scene Reconstruction and Editing",
         "source": "SIGGRAPH 2026",
