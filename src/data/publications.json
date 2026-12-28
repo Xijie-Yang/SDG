@@ -1,8 +1,108 @@
 [
     {
+        "name": "Glancer",
+        "title": "Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents",
+        "source": "preprint",
+        "authors": [
+            "Xudong Li",
+            "Wenqi Guo",
+            "Yingxiang Xu",
+            "Xueyuan Wei",
+            "Kaiwen Song",
+            "Xijie Yang",
+            "Junting Dong",
+            "Haoyu Guo",
+            "Chunhua Shen",
+            "Mulin Yu",
+            "Tao Lu"
+        ],
+        "links": [
+            {
+                "name": "Project Page",
+                "url": "https://jackie-li-0228.github.io/glancer-page/"
+            },
+            {
+                "name": "Paper (arXiv)",
+                "url": "https://arxiv.org/abs/2612.24607"
+            }
+        ],
+        "visual": "Glancer.jpg",
+        "tldr": "Glancer checks whether a robot has completed a subtask or encountered a failure. It runs at 34.5 checks per second on one GPU, allowing agents to react during execution.",
+        "abstract": "Closed-loop embodied agents that pair a large VLM brain with low-level skills must continuously answer two online questions during execution: is the current subtask complete, and has something gone wrong? Invoking a frontier VLM brain for every check takes seconds or even minutes, failing in dynamic scenes requiring rapid responses. We present Glancer, a fast, policy-agnostic 4B online judge that unifies both checks under a single probabilistic interface, running at 29.0 ms per check (34.5 FPS) on one GPU via streaming inference acceleration. To overcome the scarcity of execution-monitoring data and enable cross-embodiment transfer, we curate a training corpus combining 2.8M subtask-completion queries across 11 robot and egocentric sources with over 50K temporally labeled failure events (more than 30x the scale of prior time-annotated failure datasets) and matched successful rollouts, alongside spatial, causal, and text-only judgment data. Across offline benchmarks, Glancer substantially outperforms frontier decision APIs, large open VLMs, and specialized robot reward models on both in-distribution and unseen robots and tasks without degrading general reasoning on average, and transfers zero-shot to real-robot rollouts with far fewer false alarms. In closed-loop deployment, it bridges slow high-level reasoning and rapid online reaction, delivering substantial gains in Code-as-Policy failure recovery and real-time dynamic manipulation where slow periodic checking fails, showing that fast, high-frequency visual monitoring is essential for reliable closed-loop embodied agents. We will release the model weights, failure dataset, evaluation suite, and accelerated inference code."
+    },
+    {
+        "name": "Lend Me Your Hands",
+        "title": "Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models",
+        "source": "preprint",
+        "authors": [
+            "Kaiwen Song",
+            "Tenghui Wang",
+            "Kerui Ren",
+            "Yuping He",
+            "Jinkai Cui",
+            "Haoyu Guo",
+            "Chunhua Shen",
+            "Tao Lu",
+            "Junting Dong",
+            "Mulin Yu",
+            "Juyong Zhang"
+        ],
+        "links": [
+            {
+                "name": "Project Page",
+                "url": "https://kevin2000a.github.io/lend_me_your_hands/"
+            },
+            {
+                "name": "Paper (arXiv)",
+                "url": "https://arxiv.org/abs/2612.15069"
+            },
+            {
+                "name": "Code",
+                "url": "https://github.com/kevin2000A/LendMeYourHands"
+            }
+        ],
+        "visual": "LendMeYourHands.jpg",
+        "tldr": "Pretraining a world action model on 17,500 hours of first-person human video yields about 90% of the improvement from robot pretraining on LIBERO-Plus and RoboTwin.",
+        "abstract": "Egocentric human video is becoming an increasingly abundant source of manipulation data, yet its value for robot learning remains poorly understood. Existing studies establish that egocentric pretraining benefits robot policies and that the benefit grows with scale, but they differ in how the data is used, which makes it difficult to determine what drives the benefit and how it compares with that of robot data. We therefore first determine how egocentric data should be used, through a controlled study of egocentric pretraining for world action models that varies one design choice at a time under a fixed model and robot post-training protocol. The study covers two aspects, how human actions should be represented and what role egocentric video plays, including the reference frame of actions, joint supervision, video-only pretraining, human appearance, and camera motion. We then apply the resulting recipe at scale, pretraining on 17.5k hours of egocentric data, and compare it against pretraining on 8.3k hours of robot data with the same number of training samples on LIBERO-Plus and RoboTwin. Without any robot data, egocentric pretraining achieves about 90% of the improvement that robot pretraining provides over training from scratch."
+    },
+    {
+        "name": "Dexify",
+        "title": "Dexify: Dexterous Hand-Object Retargeting Made Easy with a Differentiable World Model",
+        "source": "preprint",
+        "authors": [
+            "Tenghui Wang",
+            "Kaiwen Song",
+            "Kerui Ren",
+            "Xijie Yang",
+            "Xinzhe Wang",
+            "Xingyu Miao",
+            "Yuanbo Xiangli",
+            "Tao Lu",
+            "Mulin Yu",
+            "Feng Gao"
+        ],
+        "links": [
+            {
+                "name": "Project Page",
+                "url": "https://sanbens.github.io/dexify/"
+            },
+            {
+                "name": "Paper (arXiv)",
+                "url": "https://arxiv.org/abs/2611.41056"
+            },
+            {
+                "name": "Code",
+                "url": "https://github.com/sanbens/dexify"
+            }
+        ],
+        "visual": "Dexify.jpg",
+        "tldr": "Dexify trains a single policy through a differentiable world model to turn human hand-object interactions into physically feasible robot hand trajectories in simulation.",
+        "abstract": "Data for dexterous robot hands is scarce. Human hand-object interactions are a promising source: they are easy to collect at scale from egocentric video. But existing methods for converting them into robot data either ignore physics or are inefficient, requiring per-clip optimization or costly model-free reinforcement learning. We present Dexify, one policy that turns recorded human hand-object interactions into physically feasible robot-hand trajectories in simulation, making them a more practical source of dexterous-hand data. The policy is trained by backpropagating through a differentiable world model. Both networks see the object through its geometry relative to the hand (the world model through the hand-object contact geometry, the policy through object inputs relative to each hand). One mirrored module serves both hands, letting single-hand clips train the same weights that bimanual clips use. We train it on 37 h of references with 3,406 objects, 84% of them reconstructed from egocentric video. In about 15 hours on one GPU, it converts 69.4% of its training clips and 51.0% of zero-shot clips with unseen objects into robot trajectories. It outperforms a recent open-source state-of-the-art tracker with less than half of its training compute (15 vs. 34 GPU-hours), making dexterous-hand data generation easier to scale."
+    },
+    {
         "name": "InternW0-Δ",
         "title": "InternW0-Δ: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data",
-        "source": "preprint",
+        "source": "ICLR 2027",
         "authors": [
             "Xingyu Miao",
             "Zizun Li",
@@ -61,6 +161,10 @@
             {
                 "name": "Paper (arXiv)",
                 "url": "https://arxiv.org/abs/2609.31394"
+            },
+            {
+                "name": "Paper (OpenReview)",
+                "url": "https://openreview.net/forum?id=XHPC3j2yB3"
             }
         ],
         "visual": "InternW0-Δ.jpg",
@@ -109,6 +213,7 @@
             "Yingxiang Xu",
             "Kaiwen Song",
             "Linning Xu",
+            "Mu Huang",
             "Bo Dai",
             "Mulin Yu",
             "Tao Lu"
@@ -125,7 +230,7 @@
         ],
         "visual": "Real2Gym.jpg",
         "tldr": "Real2Gym converts demonstration videos into interactive simulation environments where agents develop reusable manipulation skills for physical robots.",
-        "abstract": "Real-world videos provide rich demonstrations of manipulation, but turning them into reusable robot skills requires visually aligned environments, executable physical interactions, and mechanisms for learning from experience. We introduce Real2Gym, an agentic Real2Sim2Real framework that turns human and robot demonstrations into interactive simulation gyms and brings skills acquired in simulation to physical robots. The Real2Sim module reconstructs editable scenes, aligns objects and cameras with the input, validates demonstrated or retargeted actions through native physics execution, and generates task-conditioned variations with action-feasibility checks. Within these environments, the agent generates executable code for manipulation stages, observes their outcomes, and distills successful attempts and failures into reusable task procedures, object-relative motions, and recovery strategies. Through a shared perception-and-control interface, these skills guide subsequent execution in simulation and on real robots, with motions adapted to current observations and no updates to the underlying model weights. Extensive evaluations demonstrate that Real2Gym enables high-fidelity simulation environment reconstruction, outperforming GPT-6 Astra Direct Mode by 16.7% in success rate with approximately 74.9% fewer policy-execution tokens across these environments, while exceeding it by 33.3% in physical robot execution success rate across four tasks on a real Franka robot."
+        "abstract": "Real-world videos provide rich demonstrations of manipulation, but turning them into reusable robot skills requires visually aligned environments, executable physical interactions, and mechanisms for learning from experience. We introduce Real2Gym, an agentic Real2Sim2Real framework that turns human and robot demonstrations into interactive simulation gyms and brings skills acquired in simulation to physical robots. The Real2Sim module reconstructs editable scenes, aligns objects and cameras with the input, validates demonstrated or retargeted actions through native physics execution, and generates task-conditioned variations with action-feasibility checks. Within these environments, the agent generates executable code for manipulation stages, observes their outcomes, and distills successful attempts and failures into reusable task procedures, object-relative motions, and recovery strategies. Through a shared perception-and-control interface, these skills guide subsequent execution in simulation and on real robots, with motions adapted to current observations and no updates to the underlying model weights. Extensive evaluations demonstrate that Real2Gym reconstructs high-fidelity simulation environments, where its policy with skills outperforms Agent as Policy by 33.3% in success rate with approximately 44.2% fewer policy-execution tokens. Through Real2Sim2Real experience, it improves real-world success on the same tasks by 55.0% over execution without skills and generalizes to new scenes."
     },
     {
         "name": "InfiniHand",
@@ -156,12 +261,12 @@
         ],
         "visual": "InfiniHand.jpg",
         "tldr": "InfiniHand jointly reconstructs hand articulation and camera motion from egocentric video, producing streaming hand trajectories in world coordinates.",
-        "abstract": "World-space hand motion estimation from egocentric video requires recovering 3D articulated hand geometry while tracking camera egomotion. Existing approaches heavily rely on cascading independent hand pose estimators and SLAM systems, resulting in error accumulation, complex pipelines, and severe computational overhead. To address these limitations, we present InfiniHand, an end-to-end streaming feed-forward framework that jointly estimates MANO parameters, camera trajectories, and hand locations directly from uncalibrated egocentric video. InfiniHand integrates persistent spatiotemporal memory with hand-centered visual features, explicitly coupling camera motion with local hand geometry within a unified architecture. We train InfiniHand in two progressive stages by first learning robust camera-space hand priors and then extending to streaming world-space reconstruction. To support this process, we aggregate a pretraining corpus of approximately 5,000 hours of egocentric data across multiple public datasets. Extensive evaluations demonstrate that InfiniHand outperforms state-of-the-art baselines on in-domain benchmarks, achieving a 21.4% reduction in ARCTIC PA-p compared to ViDiHand while substantially mitigating world-space drift. Furthermore, InfiniHand generalizes robustly to in-the-wild videos and operates at 11.19 FPS, delivering more than twice the throughput of HaWoR."
+        "abstract": "World-space hand motion reconstruction from egocentric video requires recovering 3D articulated hand geometry while tracking camera egomotion. Existing approaches often cascade independent hand reconstruction modules with standalone camera tracking or geometric reconstruction systems, resulting in error accumulation, complex pipelines, and severe computational overhead. To address these limitations, we present InfiniHand, an end-to-end streaming feed-forward framework that reconstructs articulated hands while jointly predicting hand locations and camera trajectories directly from uncalibrated egocentric video. InfiniHand integrates persistent spatiotemporal memory with hand-centered visual features, explicitly coupling camera motion with local hand geometry within a unified architecture. We train InfiniHand in two progressive stages by first learning robust camera-space hand priors and then extending to streaming world-space reconstruction. Extensive evaluations demonstrate that InfiniHand outperforms state-of-the-art baselines on in-domain benchmarks, reducing PA-MPJPE by 42.4% on ARCTIC compared with ViDiHand while mitigating world-space drift. Furthermore, InfiniHand generalizes robustly to in-the-wild videos and operates at 11.90 FPS, delivering more than twice the throughput of HaWoR."
     },
     {
         "name": "GeoVerse",
         "title": "GeoVerse: World-Consistent Novel View Synthesis in Geometric Latent Space",
-        "source": "preprint",
+        "source": "ICLR 2027",
         "authors": [
             "Kerui Ren",
             "Tao Lu",
